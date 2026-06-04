@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Calculadora" mvid="b08fb1ec30c24be3a7a6f359bb8a871e">
+  <java-to-managed>
+    <entry java-name="crc6457a0ff03599fa476/MainActivity" managed-name="Calculadora.MainActivity, Calculadora" managed-type-token-id="33554442" />
+    <entry java-name="crc6457a0ff03599fa476/MainApplication" managed-name="Calculadora.MainApplication, Calculadora" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6457a0ff03599fa476/MainActivity" managed-name="Calculadora.MainActivity, Calculadora" managed-type-token-id="33554442" />
+    <entry java-name="crc6457a0ff03599fa476/MainApplication" managed-name="Calculadora.MainApplication, Calculadora" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

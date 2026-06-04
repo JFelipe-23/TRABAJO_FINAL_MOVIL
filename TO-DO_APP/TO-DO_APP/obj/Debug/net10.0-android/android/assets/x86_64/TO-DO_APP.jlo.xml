@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc6407de99c56d3d9f35" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="TO_DO_APP.MainActivity, TO-DO_APP">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc6407de99c56d3d9f35" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="TO_DO_APP.MainApplication, TO-DO_APP" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="TO-DO_APP" module-name="TO-DO_APP.dll">
+    <type assembly-qualified-name="TO_DO_APP.MainActivity, TO-DO_APP, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="to_do_app.MainActivity" java-key="crc6407de99c56d3d9f35.MainActivity" managed-key="TO_DO_APP.MainActivity" partial-assembly-qualified-name="TO_DO_APP.MainActivity, TO-DO_APP" />
+    <type assembly-qualified-name="TO_DO_APP.MainApplication, TO-DO_APP, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="to_do_app.MainApplication" java-key="crc6407de99c56d3d9f35.MainApplication" managed-key="TO_DO_APP.MainApplication" partial-assembly-qualified-name="TO_DO_APP.MainApplication, TO-DO_APP" />
+  </acw-types>
+</api>

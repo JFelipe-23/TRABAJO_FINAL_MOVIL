@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Punto5Raul.ViewModels"
+             xmlns:models="clr-namespace:Punto5Raul.Models"
+             x:Class="Punto5Raul.Views.ContactsPage"
+             Title="Contactos">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <SearchBar Grid.Row="0"
+                   Text="{Binding SearchText}"
+                   SearchCommand="{Binding SearchCommand}"
+                   Placeholder="Buscar contacto..." />
+
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding Contacts}"
+                        SelectionMode="Single"
+                        SelectionChanged="OnSelectionChanged">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Contact">
+                    <Frame CornerRadius="8" Padding="10" Margin="8" HasShadow="True" BackgroundColor="#FFFFFF">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <StackLayout>
+                                <Label Text="{Binding Name}" FontSize="16" FontAttributes="Bold" />
+                                <Label Text="{Binding Phone}" FontSize="14" TextColor="Gray" />
+                                <Label Text="{Binding Email}" FontSize="12" TextColor="Gray" />
+                            </StackLayout>
+                            <Image Source="dotnet_bot.png" WidthRequest="40" HeightRequest="40" VerticalOptions="Center" Grid.Column="1" />
+                            <SwipeView.GestureRecognizers>
+                                <TapGestureRecognizer Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.EditContactCommand}" CommandParameter="{Binding .}" NumberOfTapsRequired="1" />
+                            </SwipeView.GestureRecognizers>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button Grid.Row="2"
+                Text="➕ Nuevo Contacto"
+                Command="{Binding NewContactCommand}"
+                BackgroundColor="Green"
+                TextColor="White"
+                Margin="10" />
+    </Grid>
+
+</ContentPage>

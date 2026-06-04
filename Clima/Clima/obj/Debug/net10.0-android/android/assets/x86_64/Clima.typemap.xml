@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Clima" mvid="142a8c55931643379dba7523573a94be">
+  <java-to-managed>
+    <entry java-name="crc64279ddf6c2bb85cc7/MainActivity" managed-name="Clima.MainActivity, Clima" managed-type-token-id="33554444" />
+    <entry java-name="crc64279ddf6c2bb85cc7/MainApplication" managed-name="Clima.MainApplication, Clima" managed-type-token-id="33554445" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64279ddf6c2bb85cc7/MainActivity" managed-name="Clima.MainActivity, Clima" managed-type-token-id="33554444" />
+    <entry java-name="crc64279ddf6c2bb85cc7/MainApplication" managed-name="Clima.MainApplication, Clima" managed-type-token-id="33554445" />
+  </managed-to-java>
+</api>

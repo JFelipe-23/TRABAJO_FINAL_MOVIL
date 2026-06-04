@@ -1,0 +1,19 @@
+﻿using Microsoft.Extensions.DependencyInjection;
+
+namespace Punto5Raul
+{
+    public partial class App : Application
+    {
+        public App()
+        {
+            InitializeComponent();
+            // App starts in AppShell (created in CreateWindow).
+            // Resource dictionaries are defined in App.xaml and will be loaded by InitializeComponent.
+        }
+
+        protected override Window CreateWindow(IActivationState? activationState)
+        {
+            return new Window(new AppShell());
+        }
+    }
+}

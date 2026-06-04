@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64279ddf6c2bb85cc7" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Clima.MainActivity, Clima">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64279ddf6c2bb85cc7" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Clima.MainApplication, Clima" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Clima" module-name="Clima.dll">
+    <type assembly-qualified-name="Clima.MainActivity, Clima, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="clima.MainActivity" java-key="crc64279ddf6c2bb85cc7.MainActivity" managed-key="Clima.MainActivity" partial-assembly-qualified-name="Clima.MainActivity, Clima" />
+    <type assembly-qualified-name="Clima.MainApplication, Clima, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="clima.MainApplication" java-key="crc64279ddf6c2bb85cc7.MainApplication" managed-key="Clima.MainApplication" partial-assembly-qualified-name="Clima.MainApplication, Clima" />
+  </acw-types>
+</api>

@@ -1,0 +1,14 @@
+﻿using Microsoft.Maui.Controls;
+using Punto5Raul.ViewModels;
+
+namespace Punto5Raul.Views
+{
+    public partial class ContactsPage : ContentPage
+    {
+        public ContactsPage(ContactsViewModel vm)
+        {
+            InitializeComponent();
+            BindingContext = vm;
+        }
+    }
+}

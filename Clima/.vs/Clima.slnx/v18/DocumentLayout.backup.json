@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JuanF\\source\\repos\\Clima\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8532CF53-277E-44CD-A4AC-4C8A8154CB52}|Clima\\Clima.csproj|c:\\users\\juanf\\source\\repos\\clima\\clima\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8532CF53-277E-44CD-A4AC-4C8A8154CB52}|Clima\\Clima.csproj|solutionrelative:clima\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8532CF53-277E-44CD-A4AC-4C8A8154CB52}|Clima\\Clima.csproj|c:\\users\\juanf\\source\\repos\\clima\\clima\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8532CF53-277E-44CD-A4AC-4C8A8154CB52}|Clima\\Clima.csproj|solutionrelative:clima\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8532CF53-277E-44CD-A4AC-4C8A8154CB52}|Clima\\Clima.csproj|c:\\users\\juanf\\source\\repos\\clima\\clima\\weatherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8532CF53-277E-44CD-A4AC-4C8A8154CB52}|Clima\\Clima.csproj|solutionrelative:clima\\weatherdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\JuanF\\source\\repos\\Clima\\Clima\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Clima\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\JuanF\\source\\repos\\Clima\\Clima\\MainPage.xaml",
+              "RelativeToolTip": "Clima\\MainPage.xaml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T17:01:41.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JuanF\\source\\repos\\Clima\\Clima\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Clima\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\JuanF\\source\\repos\\Clima\\Clima\\MainPage.xaml.cs",
+              "RelativeToolTip": "Clima\\MainPage.xaml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T16:54:34.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherData.cs",
+              "DocumentMoniker": "C:\\Users\\JuanF\\source\\repos\\Clima\\Clima\\WeatherData.cs",
+              "RelativeDocumentMoniker": "Clima\\WeatherData.cs",
+              "ToolTip": "C:\\Users\\JuanF\\source\\repos\\Clima\\Clima\\WeatherData.cs",
+              "RelativeToolTip": "Clima\\WeatherData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T16:29:23.75Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

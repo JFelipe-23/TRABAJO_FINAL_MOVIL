@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64fa584706139b6bb8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Punto5Raul.MainActivity, Punto5Raul">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64fa584706139b6bb8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Punto5Raul.MainApplication, Punto5Raul" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Punto5Raul" module-name="Punto5Raul.dll">
+    <type assembly-qualified-name="Punto5Raul.MainActivity, Punto5Raul, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="punto5raul.MainActivity" java-key="crc64fa584706139b6bb8.MainActivity" managed-key="Punto5Raul.MainActivity" partial-assembly-qualified-name="Punto5Raul.MainActivity, Punto5Raul" />
+    <type assembly-qualified-name="Punto5Raul.MainApplication, Punto5Raul, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="punto5raul.MainApplication" java-key="crc64fa584706139b6bb8.MainApplication" managed-key="Punto5Raul.MainApplication" partial-assembly-qualified-name="Punto5Raul.MainApplication, Punto5Raul" />
+  </acw-types>
+</api>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Punto5Raul" mvid="86c6c2d55f1d48f2b81e065297230c43">
+  <java-to-managed>
+    <entry java-name="crc64fa584706139b6bb8/MainActivity" managed-name="Punto5Raul.MainActivity, Punto5Raul" managed-type-token-id="33554442" />
+    <entry java-name="crc64fa584706139b6bb8/MainApplication" managed-name="Punto5Raul.MainApplication, Punto5Raul" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64fa584706139b6bb8/MainActivity" managed-name="Punto5Raul.MainActivity, Punto5Raul" managed-type-token-id="33554442" />
+    <entry java-name="crc64fa584706139b6bb8/MainApplication" managed-name="Punto5Raul.MainApplication, Punto5Raul" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

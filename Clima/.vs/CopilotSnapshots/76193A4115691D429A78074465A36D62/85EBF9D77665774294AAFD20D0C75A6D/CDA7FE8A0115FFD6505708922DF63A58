@@ -1,0 +1,23 @@
+﻿public partial class MainPage : ContentPage
+{
+    private WeatherData weatherData;
+    public MainPage()
+    {
+        InitializeComponent();
+        // Crear datos de ejemplo
+        weatherData = new WeatherData
+        {
+            Temperature = 24.5,
+            Humidity = 65,
+            Condition = "Parcialmente nublado"
+        };
+        // Asignar BindingContext
+        this.BindingContext = weatherData;
+    }
+
+    private void InitializeComponent()
+    {
+        throw new NotImplementedException();
+    }
+}
+

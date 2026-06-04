@@ -1,0 +1,35 @@
+﻿namespace Clima;
+
+public partial class MainPage : ContentPage
+{
+    private WeatherData weatherData;
+
+    public MainPage()
+    {
+        InitializeComponent();
+        // Crear datos de ejemplo
+        weatherData = new WeatherData
+        {
+            Temperature = 24.5,
+            Humidity = 65,
+            Condition = "Parcialmente nublado"
+        };
+        // Asignar BindingContext
+        this.BindingContext = weatherData;
+    }
+
+    private void OnActualizarClicked(object sender, EventArgs e)
+    {
+        // Implementar la lógica de actualizar clima
+        weatherData.Temperature = Random.Shared.Next(15, 35);
+        weatherData.Humidity = Random.Shared.Next(30, 90);
+    }
+}
+
+public class WeatherData
+{
+    public double Temperature { get; set; }
+    public int Humidity { get; set; }
+    public string Condition { get; set; }
+}
+

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TO_DO_APP.MainPage"
+             Title="Mis Tareas">
+
+    <Grid RowDefinitions="Auto, *, Auto" Padding="15">
+        <!-- Entrada de nueva tarea -->
+        <Grid ColumnDefinitions="*, Auto" RowSpacing="10" Margin="0,0,0,15">
+            <Entry 
+                x:Name="TaskInput"
+                Placeholder="Agregar nueva tarea..."
+                Text="{Binding NewTaskName}"
+                Grid.Column="0"
+                Margin="0,0,10,0"/>
+
+            <Button 
+                Text="Agregar"
+                Command="{Binding AddTaskCommand}"
+                Grid.Column="1"
+                WidthRequest="80"/>
+        </Grid>
+
+        <!-- Lista de tareas -->
+        <CollectionView 
+            ItemsSource="{Binding Tasks}"
+            Grid.Row="1"
+            SelectionMode="Single">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10" ColumnDefinitions="Auto, *, Auto" ColumnSpacing="10" RowSpacing="5">
+                        <CheckBox 
+                            IsChecked="{Binding IsCompleted}"
+                            Grid.Column="0"
+                            VerticalOptions="Center"/>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="3">
+                            <Label 
+                                Text="{Binding Name}"
+                                FontSize="16"
+                                FontAttributes="Bold"/>
+                            <Label 
+                                Text="{Binding CreatedAt, StringFormat='{0:dd/MM/yyyy HH:mm}'}"
+                                FontSize="12"
+                                TextColor="Gray"/>
+                        </VerticalStackLayout>
+
+                        <Button 
+                            Text="Eliminar"
+                            Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.DeleteTaskCommand}"
+                            CommandParameter="{Binding .}"
+                            Grid.Column="2"
+                            Padding="10,5"
+                            FontSize="12"/>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Resumen de tareas -->
+        <Label 
+            Text="{Binding Tasks.Count, StringFormat='Total de tareas: {0}'}"
+            Grid.Row="2"
+            HorizontalTextAlignment="Center"
+            Margin="0,15,0,0"
+            FontSize="14"
+            FontAttributes="Bold"/>
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,107 @@
+﻿using System.Collections.ObjectModel;
+using System.ComponentModel;
+using System.Runtime.CompilerServices;
+using System.Threading.Tasks;
+using System.Windows.Input;
+using Punto5Raul.Models;
+using Punto5Raul.Services;
+using Microsoft.Maui.Controls;
+
+namespace Punto5Raul.ViewModels
+{
+    public class ContactsViewModel : INotifyPropertyChanged
+    {
+        private readonly DatabaseService _database;
+
+        public event PropertyChangedEventHandler PropertyChanged;
+
+        private ObservableCollection<Contact> _contacts = new ObservableCollection<Contact>();
+        public ObservableCollection<Contact> Contacts
+        {
+            get => _contacts;
+            set { _contacts = value; OnPropertyChanged(); }
+        }
+
+        private Contact _currentContact;
+        public Contact CurrentContact
+        {
+            get => _currentContact;
+            set { _currentContact = value; OnPropertyChanged(); }
+        }
+
+        private string _searchText;
+        public string SearchText
+        {
+            get => _searchText;
+            set { _searchText = value; OnPropertyChanged(); }
+        }
+
+        public ICommand LoadContactsCommand { get; }
+        public ICommand SaveContactCommand { get; }
+        public ICommand DeleteContactCommand { get; }
+        public ICommand SearchCommand { get; }
+        public ICommand NewContactCommand { get; }
+
+        public ContactsViewModel(DatabaseService database)
+        {
+            _database = database;
+            LoadContactsCommand = new Command(async () => await LoadContacts());
+            SaveContactCommand = new Command(async () => await SaveContact());
+            DeleteContactCommand = new Command<Contact>(async c => await DeleteContact(c));
+            SearchCommand = new Command(async () => await Search());
+            NewContactCommand = new Command(async () => await NewContact());
+
+            // Inicializar
+            _ = LoadContacts();
+        }
+
+        protected void OnPropertyChanged([CallerMemberName] string name = null)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
+        }
+
+        public async Task LoadContacts()
+        {
+            var list = await _database.GetContactsAsync();
+            Contacts = new ObservableCollection<Contact>(list);
+        }
+
+        public async Task SaveContact()
+        {
+            if (CurrentContact == null) return;
+            if (CurrentContact.CreatedAt == default)
+                CurrentContact.CreatedAt = System.DateTime.Now;
+            await _database.SaveContactAsync(CurrentContact);
+            await LoadContacts();
+            await Shell.Current.GoToAsync("..");
+        }
+
+        public async Task DeleteContact(Contact contact)
+        {
+            if (contact == null) return;
+            bool confirm = await Shell.Current.DisplayAlert("Confirmar", $"¿Eliminar a {contact.Name}?", "Sí", "No");
+            if (confirm)
+            {
+                await _database.DeleteContactAsync(contact);
+                await LoadContacts();
+            }
+        }
+
+        public async Task Search()
+        {
+            if (string.IsNullOrWhiteSpace(SearchText))
+                await LoadContacts();
+            else
+            {
+                var results = await _database.SearchContactsAsync(SearchText);
+                Contacts = new ObservableCollection<Contact>(results);
+            }
+        }
+
+        public async Task NewContact()
+        {
+            CurrentContact = new Contact();
+            await Shell.Current.GoToAsync(nameof(Views.ContactDetailPage));
+        }
+    }
+}
