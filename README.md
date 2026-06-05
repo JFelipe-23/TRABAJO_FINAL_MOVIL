@@ -4,7 +4,7 @@ Colección de 5 aplicaciones móviles desarrolladas con **.NET MAUI** (Multi-pla
 
 ---
 
-## 📋 Contenido
+##  Contenido
 
 1. [Calculadora](#1-calculadora)
 2. [Clima](#2-clima)
@@ -14,7 +14,7 @@ Colección de 5 aplicaciones móviles desarrolladas con **.NET MAUI** (Multi-pla
 
 ---
 
-## 1. 🧮 Calculadora
+## 1.  Calculadora
 
 **Ubicación:** `./Calculadora`
 
@@ -22,11 +22,11 @@ Colección de 5 aplicaciones móviles desarrolladas con **.NET MAUI** (Multi-pla
 Aplicación calculadora básica que realiza operaciones matemáticas fundamentales. Permite al usuario ingresar dos números, seleccionar una operación y obtener el resultado en tiempo real.
 
 ### Características
-- ✅ Operaciones básicas: **Suma**, **Resta**, **Multiplicación**, **División**
-- ✅ Validación de entrada de datos
-- ✅ Manejo de errores (división entre cero)
-- ✅ Interfaz intuitiva con Entry fields y Picker
-- ✅ Visualización de resultados con formato de dos decimales
+-  Operaciones básicas: **Suma**, **Resta**, **Multiplicación**, **División**
+  -  Validación de entrada de datos
+-  Manejo de errores (división entre cero)
+-  Interfaz intuitiva con Entry fields y Picker
+-  Visualización de resultados con formato de dos decimales
 
 ### Componentes principales
 - **MainPage.xaml.cs**: Lógica de cálculo
@@ -48,7 +48,7 @@ Aplicación calculadora básica que realiza operaciones matemáticas fundamental
 
 ---
 
-## 2. 🌤️ Clima
+## 2. Clima
 
 **Ubicación:** `./Clima`
 
@@ -56,12 +56,12 @@ Aplicación calculadora básica que realiza operaciones matemáticas fundamental
 Aplicación que simula la visualización de datos meteorológicos. Muestra temperatura, humedad y condiciones climáticas con la posibilidad de actualizar los datos.
 
 ### Características
-- ✅ Visualización de **Temperatura** (en °C)
-- ✅ Visualización de **Humedad** (en %)
-- ✅ Visualización de **Condición climática**
-- ✅ Botón de actualización que genera datos aleatorios
-- ✅ Data binding con INotifyPropertyChanged
-- ✅ Interfaz reactiva
+- Visualización de **Temperatura** (en °C)
+- Visualización de **Humedad** (en %)
+- Visualización de **Condición climática**
+- Botón de actualización que genera datos aleatorios
+- Data binding con INotifyPropertyChanged
+- Interfaz reactiva
 
 ### Componentes principales
 - **MainPage.xaml.cs**: Gestión de la página
@@ -90,7 +90,7 @@ Aplicación que simula la visualización de datos meteorológicos. Muestra tempe
 
 ---
 
-## 3. 👋 Mi Primer App
+## 3. Mi Primer App
 
 **Ubicación:** `./MiPrimerApp`
 
@@ -98,11 +98,11 @@ Aplicación que simula la visualización de datos meteorológicos. Muestra tempe
 Aplicación introductoria simple que demuestra conceptos básicos de MAUI. Permite al usuario ingresar su nombre y recibir un saludo personalizado.
 
 ### Características
-- ✅ Campo de entrada de **texto** (Entry)
-- ✅ Saludo personalizado
-- ✅ Validación de entrada vacía
-- ✅ Cambio de color de mensajes
-- ✅ Interfaz minimalista y clara
+- Campo de entrada de **texto** (Entry)
+- Saludo personalizado
+- Validación de entrada vacía
+- Cambio de color de mensajes
+- Interfaz minimalista y clara
 
 ### Componentes principales
 - **MainPage.xaml.cs**: Lógica principal
@@ -128,7 +128,7 @@ Aplicación introductoria simple que demuestra conceptos básicos de MAUI. Permi
 
 ---
 
-## 4. 🔢 Punto 5 Raul
+## 4. Punto 5 Raul
 
 **Ubicación:** `./Punto5Raul`
 
@@ -136,11 +136,11 @@ Aplicación introductoria simple que demuestra conceptos básicos de MAUI. Permi
 Aplicación contador que incrementa un valor cada vez que se presiona un botón. Demuestra la estructura MVVM con Models, ViewModels y Services.
 
 ### Características
-- ✅ Botón contador que incrementa con cada clic
-- ✅ Visualización dinámica del texto del botón
-- ✅ Anuncio de pantalla (Accessibility)
-- ✅ Estructura MVVM organizada
-- ✅ Modularidad y separación de responsabilidades
+- Botón contador que incrementa con cada clic
+- Visualización dinámica del texto del botón
+- Anuncio de pantalla (Accessibility)
+- Estructura MVVM organizada
+- Modularidad y separación de responsabilidades
 
 ### Estructura del proyecto
 ```
@@ -176,7 +176,7 @@ Punto5Raul/
 
 ---
 
-## 5. ✅ TO-DO App
+## 5. TO-DO App
 
 **Ubicación:** `./TO-DO_APP`
 
@@ -184,12 +184,12 @@ Punto5Raul/
 Aplicación de gestión de tareas completa que implementa el patrón **MVVM** con MVVM Toolkit. Permite crear, visualizar, completar y eliminar tareas.
 
 ### Características
-- ✅ **CRUD completo**: Crear, Leer, Actualizar, Eliminar tareas
-- ✅ Marcación de tareas como completadas
-- ✅ Visualización de lista de tareas
-- ✅ MVVM con MVVM Toolkit de Community
-- ✅ ObservableCollection para actualizaciones reactivas
-- ✅ Tareas de ejemplo precargadas
+-**CRUD completo**: Crear, Leer, Actualizar, Eliminar tareas
+- Marcación de tareas como completadas
+- Visualización de lista de tareas
+- MVVM con MVVM Toolkit de Community
+   ObservableCollection para actualizaciones reactivas
+- Tareas de ejemplo precargadas
 
 ### Componentes principales
 - **MainViewModel.cs**: Lógica MVVM
